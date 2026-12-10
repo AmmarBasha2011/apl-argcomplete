@@ -1,0 +1,20 @@
+{
+  "name": "argcomplete",
+  "package": "argcomplete",
+  "version": "1.0.0",
+  "title": "مكتبة argcomplete للغة APL",
+  "description": "مكتبة argcomplete للغة APL. كلمات عربية للغة APL تلف حزمة argcomplete.",
+  "entry": "argcomplete_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "argcomplete"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "argcomplete"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-argcomplete"
+}
